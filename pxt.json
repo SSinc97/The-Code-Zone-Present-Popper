@@ -1,0 +1,30 @@
+{
+    "name": "block breaker",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "Sprites Advanced": "github:The-Code-Zone/Sprites-Advanced-pxt-extension#v0.1.12"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "images.g.jres",
+        "images.g.ts",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.3",
+        "pxt": "10.0.23",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
